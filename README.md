@@ -90,12 +90,64 @@ An Android controller-driven pointer with configurable input mappings, cursor mo
 
 My professional work includes containerized application delivery on AWS, CI/CD automation, cloud account organization, internal data-processing applications and PCI DSS assessment support. Proprietary code and internal infrastructure are intentionally not published here.
 
-Outside work, I experiment with Linux, virtualization, self-hosted services and AI-assisted automation.
+## Homelab & self-hosted infrastructure
 
-## GitHub activity
+I maintain a hands-on lab for experimenting with infrastructure, systems engineering, and automation outside of work. It's a place to test ideas, validate software, and develop operational skills in a controlled environment.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Virtualization & compute
+
+- Proxmox-based virtualization
+- Linux and Windows test environments
+- GPU passthrough and hardware experimentation
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 Containers & self-hosting
+
+- Docker-based application workloads
+- Local development and testing
+- Service lifecycle management
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💾 Storage & systems
+
+- Network-attached storage
+- Linux administration
+- Data and service management
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Automation & networking
+
+- Infrastructure experimentation
+- Repeatable configuration and workflows
+- Network administration and secure operations
+
+</td>
+</tr>
+</table>
+
+<sub>This is a capability-level overview. Detailed topology, system identifiers, addresses, access methods, service inventory, and configuration remain private.</sub>
+
+## GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/BrianCodez?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=BrianCodez&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;hide_rank=true" alt="GitHub contribution statistics" width="460"/></a>
+  <a href="https://github.com/BrianCodez?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=BrianCodez&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;hide_rank=true&amp;custom_title=GitHub%20Stats" alt="Public GitHub statistics: stars, commits, pull requests, and issues" width="54%"/></a>
+  <a href="https://github.com/BrianCodez?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrianCodez&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages across public repositories" width="41%"/></a>
+  <br/><br/>
+  <a href="https://github.com/BrianCodez"><img src="https://streak-stats.demolab.com/?user=BrianCodez&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution totals, current streak, and longest streak" width="95%"/></a>
+  <br/>
+  <sub>Based on publicly visible GitHub activity. Language distribution reflects repository code, not proficiency.</sub>
   <br/>
   <a href="https://github.com/BrianCodez?tab=repositories">Explore all public repositories</a>
 </div>
