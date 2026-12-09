@@ -80,10 +80,10 @@ An Android controller-driven pointer with configurable input mappings, cursor mo
 
 | Domain | Technologies |
 | :--- | :--- |
-| Cloud & infrastructure | <img src="https://skillicons.dev/icons?i=aws,azure,terraform" alt="AWS, Azure, Terraform" height="34"/> &nbsp; Pulumi · AWS Control Tower |
-| DevOps & systems | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx" alt="Docker, GitHub Actions, Linux, Nginx" height="34"/> |
-| Development | <img src="https://skillicons.dev/icons?i=python,ts,js,powershell" alt="Python, TypeScript, JavaScript, PowerShell" height="34"/> |
-| Applications & data | <img src="https://skillicons.dev/icons?i=django,nextjs,mysql" alt="Django, Next.js, MySQL" height="34"/> &nbsp; REST APIs |
+| Cloud & infrastructure | <img src="https://skillicons.dev/icons?i=aws,azure,terraform" alt="AWS, Azure, Terraform" height="34"/> <br/> AWS · Azure · Terraform · Pulumi · AWS Control Tower |
+| DevOps & systems | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx" alt="Docker, GitHub Actions, Linux, Nginx" height="34"/> <br/> Docker · GitHub Actions · Linux · Nginx |
+| Development | <img src="https://skillicons.dev/icons?i=python,ts,js,powershell" alt="Python, TypeScript, JavaScript, PowerShell" height="34"/> <br/> Python · TypeScript · JavaScript · PowerShell |
+| Applications & data | <img src="https://skillicons.dev/icons?i=django,nextjs,mysql" alt="Django, Next.js, MySQL" height="34"/> <br/> Django · Next.js · MySQL · REST APIs |
 | Security & operations | PCI DSS · IAM · Entra ID · Intune · Trivy · CloudWatch |
 
 ## Beyond the public repositories
