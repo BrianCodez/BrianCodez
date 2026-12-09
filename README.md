@@ -13,7 +13,7 @@ I'm a systems administrator working at the intersection of **cloud infrastructur
 - **Cloud:** AWS infrastructure, multi-account environments, containerized workloads and serverless services.
 - **Delivery:** CI/CD, infrastructure as code, repeatable deployments and operational automation.
 - **Security:** PCI DSS v4.0 assessment support, identity management and secure software delivery.
-- **Education:** B.S. in Management Information Systems, Florida Atlantic University.
+- **Education:** B.S. in Management Information Systems, Florida Atlantic University. <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png" alt="FAU Owls" width="30" height="30" align="center"/>
 
 ## Featured engineering projects
 
